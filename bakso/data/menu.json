@@ -1,0 +1,65 @@
+{
+    "menu":[
+        {
+            "kategori":"makanan",
+            "nama":"bakso",
+            "deskripsi":"bola daging, mie, kuah kadul, seledri, bawang goreng.",
+            "harga": 15000,
+            "gambar":"bakso.jpg"
+        },
+        {
+            "kategori":"makanan",
+            "nama":"mie ayam",
+            "deskripsi":"mie, potong ayam manis, sawi,pangsit.",
+            "harga": 13000,
+            "gambar":"mie ayam1.jpeg"
+        },
+        {
+            "kategori":"minuman",
+            "nama":"es teh manis",
+            "deskripsi":"teh seduh, gula asli, es batu.",
+            "harga": 5000,
+            "gambar":"es teh.jpeg"
+        },
+        {
+            "kategori":"makanan",
+            "nama":"nasi,goreng special",
+            "deskripsi":"nasi,telur,ayam suwir,kerupuk,acar.",
+            "harga": 18000,
+            "gambar":"nasi goreng.jpg"
+        },
+        {
+            "kategori":"minuman",
+            "nama":"kopi susu",
+            "deskripsi":"espresso, susu segar, gula aren.",
+            "harga": 15000,
+            "gambar":"kopi_susu.jpg"
+        },
+        {
+            "kategori":"minuman",
+            "nama":"jus alpukat",
+            "deskripsi":"alpukat mentega, susu cokelat, es batu.",
+            "harga": 12000,
+            "gambar":"jus-alpukat.jpg"
+        },
+        {
+            "kategori":"camilan",
+            "nama":"kentang goreng",
+            "deskripsi":"kentang potong, saus sambal, mayones.",
+            "harga": 10000,
+            "gambar":"kentang goreng.jpeg"
+        },
+        {
+            "kategori":"makanan",
+            "nama":"sate ayam",
+            "deskripsi":"10 tusuk sate ayam, bumbu kacang, lontong.",
+            "harga": 25000,
+            "gambar":"sate ayam.jpeg"
+        },
+        {
+
+        }
+    ]
+}
+            
+            
